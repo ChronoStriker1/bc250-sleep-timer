@@ -1,0 +1,11 @@
+{
+  "name": "Sleep Timer",
+  "author": "ChronoStriker1",
+  "flags": ["root"],
+  "api_version": 1,
+  "publish": {
+    "tags": ["power", "sleep", "timer", "bc250", "remote"],
+    "description": "Extended sleep timer (Off, 30m, 1h, 2h, 3h, 4h) with SofaBaton remote cycling and a Steam Big Picture Mode overlay.",
+    "image": ""
+  }
+}
